@@ -2,26 +2,48 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+
+html{
+  font-size: 62.5%;
+  overflow-x: hidden;
+}
+body{
+  background:rgba(0,0,0,0.8);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+::selection{
+  background-color: yellow;
+
 }
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+#navbar{
+  z-index: 1000;
+  background: #333;
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
+#box{
+  background: #333;
+
+}
+
+.input{
+  background: none;
+}
+
+.icons{
+  border-radius: 50%;
+  color: #fff;
+}
+
+.box1:hover{
+color: #333;
+
+}
+
+.box1 h1:hover{
+  color: #333;
+}
+
+.box1 p:hover{
+  color: #333;
 }
